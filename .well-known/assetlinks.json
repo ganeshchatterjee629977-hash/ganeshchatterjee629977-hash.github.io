@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ganeshchatterjee629977_hash.twa",
+        "sha256_cert_fingerprints": ["17:C3:2E:0C:34:80:94:EF:3F:82:45:02:8B:0F:44:6D:1F:79:23:E8:C8:84:E8:B9:D0:27:ED:A3:A3:66:8B:FD"]
+      }
+    }]
